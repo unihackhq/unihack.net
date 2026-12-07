@@ -1,0 +1,37 @@
+[
+  {
+    "ail": 0,
+    "label": "No AI",
+    "description": "No generative AI assistance."
+  },
+  {
+    "ail": 1,
+    "label": "Minor assistance",
+    "description": "Humans create the work; AI assists with small suggestions, explanations or corrections."
+  },
+  {
+    "ail": 2,
+    "label": "AI-assisted creation",
+    "description": "Humans create and direct the work; AI generates discrete parts."
+  },
+  {
+    "ail": 3,
+    "label": "AI-accelerated creation",
+    "description": "Humans define the detailed approach; AI produces substantial parts of the work."
+  },
+  {
+    "ail": 4,
+    "label": "AI-led implementation",
+    "description": "Humans define the idea and requirements; AI leads the detailed design or implementation."
+  },
+  {
+    "ail": 5,
+    "label": "AI-generated work",
+    "description": "Humans give a broad objective; AI determines the approach and produces most of the work."
+  },
+  {
+    "ail": 6,
+    "label": "AI-autonomous creation",
+    "description": "AI independently initiates, plans and creates the work."
+  }
+]

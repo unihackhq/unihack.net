@@ -1,0 +1,57 @@
+@import "#styles/core.css";
+
+.entry {
+  padding: 16px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: row;
+  gap: 32px;
+
+  .ail {
+    font-weight: bold;
+    width: 90px;
+    font-size: 24px;
+  }
+
+  .text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: white;
+
+    .label {
+      font-weight: 700;
+      color: white;
+    }
+
+    p {
+      margin: 0;
+      font-weight: 400;
+      color: rgba(255, 255, 255, 0.7);
+    }
+  }
+
+  &:global(#ail-0) {
+    background: var(--palette-ai-level-0);
+  }
+  &:global(#ail-1) {
+    background: var(--palette-ai-level-1);
+  }
+  &:global(#ail-2) {
+    background: var(--palette-ai-level-2);
+  }
+  &:global(#ail-3) {
+    background: var(--palette-ai-level-3);
+  }
+  &:global(#ail-4) {
+    background: var(--palette-ai-level-4);
+  }
+  &:global(#ail-5) {
+    background: var(--palette-ai-level-5);
+  }
+  &:global(#ail-6) {
+    background: var(--palette-ai-level-6);
+  }
+}
