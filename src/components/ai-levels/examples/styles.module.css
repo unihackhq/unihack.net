@@ -1,0 +1,46 @@
+@import "#styles/core.css";
+
+.table {
+  width: 100%;
+
+  thead th {
+    text-align: left;
+  }
+
+  th,
+  td {
+    padding: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .level {
+    width: 100px;
+    font-weight: bold;
+  }
+
+  .example {
+    background: rgba(0, 0, 0, 0.2);
+  }
+
+  .AIL-0 {
+    background: var(--palette-ai-level-0);
+  }
+  .AIL-1 {
+    background: var(--palette-ai-level-1);
+  }
+  .AIL-2 {
+    background: var(--palette-ai-level-2);
+  }
+  .AIL-3 {
+    background: var(--palette-ai-level-3);
+  }
+  .AIL-4 {
+    background: var(--palette-ai-level-4);
+  }
+  .AIL-5 {
+    background: var(--palette-ai-level-5);
+  }
+  .AIL-6 {
+    background: var(--palette-ai-level-6);
+  }
+}

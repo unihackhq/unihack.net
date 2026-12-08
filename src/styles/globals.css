@@ -7,6 +7,15 @@
   --palette-blue: #3fd2ff;
   --palette-pink: #ff3f8e;
   --palette-purple: #7762f6;
+
+  /** AI Level Colors */
+  --palette-ai-level-0: #46a758;
+  --palette-ai-level-1: #12a594;
+  --palette-ai-level-2: #3b9eff;
+  --palette-ai-level-3: #5b5bd6;
+  --palette-ai-level-4: #7d66d9;
+  --palette-ai-level-5: #a84885;
+  --palette-ai-level-6: #ee518a;
 }
 
 body {

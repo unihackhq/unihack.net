@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Ideation",
+    "examples": {
+      "AIL-0": "None (human generates own idea)",
+      "AIL-1": "Clarify concepts",
+      "AIL-2": "Suggest alternatives",
+      "AIL-3": "Synthesize specified research",
+      "AIL-4": "Develop solution to chosen problem",
+      "AIL-5": "Choose problem and idea on request",
+      "AIL-6": "Independently initiate idea"
+    }
+  },
+  {
+    "title": "Architecture",
+    "examples": {
+      "AIL-0": "None (human generates own architecture)",
+      "AIL-1": "Explain libraries",
+      "AIL-2": "Suggest design decisions",
+      "AIL-3": "Elaborate specified architecture",
+      "AIL-4": "Select architecture from requirements",
+      "AIL-5": "Devise architecture from broad request",
+      "AIL-6": "Independently initiate architecture work"
+    }
+  },
+  {
+    "title": "Code",
+    "examples": {
+      "AIL-0": "None (human writes own code)",
+      "AIL-1": "Explain errors",
+      "AIL-2": "Generate functions",
+      "AIL-3": "Generate code from detailed design",
+      "AIL-4": "Implement features from requirements",
+      "AIL-5": "Build app from broad request",
+      "AIL-6": "Independently initiate and build features"
+    }
+  },
+  {
+    "title": "Visuals",
+    "examples": {
+      "AIL-0": "None (human creates own design)",
+      "AIL-1": "Suggest refinements",
+      "AIL-2": "Generate individual assets",
+      "AIL-3": "Produce designs from specifications",
+      "AIL-4": "Lead visual design from brief",
+      "AIL-5": "Devise and create visuals from broad request",
+      "AIL-6": "Independently initiate visual work"
+    }
+  },
+  {
+    "title": "Testing",
+    "examples": {
+      "AIL-0": "None (human performs own testing)",
+      "AIL-1": "Explain failures",
+      "AIL-2": "Generate individual tests",
+      "AIL-3": "Implement specified test strategy",
+      "AIL-4": "Lead testing and fixes",
+      "AIL-5": "Devise and execute testing from broad request",
+      "AIL-6": "Independently initiate testing and repairs"
+    }
+  },
+  {
+    "title": "Pitch",
+    "examples": {
+      "AIL-0": "None (human prepares own pitch)",
+      "AIL-1": "Proofread",
+      "AIL-2": "Draft individual sections",
+      "AIL-3": "Produce content from detailed outline",
+      "AIL-4": "Lead narrative from key facts",
+      "AIL-5": "Devise and produce pitch from broad request",
+      "AIL-6": "Independently initiate pitch work"
+    }
+  }
+]
