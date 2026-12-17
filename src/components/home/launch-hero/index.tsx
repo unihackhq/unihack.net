@@ -1,6 +1,6 @@
-import { Button } from '@/components/button'
-import ReactPlayer from 'react-player'
-import styles from './styles.module.css'
+import { Button } from "@/components/button";
+import ReactPlayer from "react-player";
+import styles from "./styles.module.css";
 
 export const LaunchHero = () => {
   return (
@@ -21,14 +21,11 @@ export const LaunchHero = () => {
             <span>March 12-14, 2027</span>
           </p>
           <div className={styles.buttons}>
-            <Button
-              href="https://forms.gle/B9xc8BdnMq8CpeBW8"
-              text="Pre-register Now"
-            />
+            <Button href="https://manage.unihack.net" text="Register Now" />
             <Button href="/sponsor" text="Sponsor Us" />
           </div>
         </div>
       </div>
     </section>
-  )
-}
+  );
+};
