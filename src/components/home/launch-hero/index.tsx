@@ -21,7 +21,8 @@ export const LaunchHero = () => {
             <span>March 12-14, 2027</span>
           </p>
           <div className={styles.buttons}>
-            <Button href="https://manage.unihack.net" text="Register Now" />
+            <Button href="https://manage.unihack.net/auth/signup" text="Register Now" />
+            <Button href="https://manage.unihack.net/" text="Manage My Team" />
             <Button href="/sponsor" text="Sponsor Us" />
           </div>
         </div>
